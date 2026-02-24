@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Bolageriet Export",
+  "version": "1.0",
+  "description": "Export receipts from Bolageriet as CSV",
+  "permissions": ["cookies"],
+  "host_permissions": ["https://app.bolageriet.se/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://app.bolageriet.se/*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
