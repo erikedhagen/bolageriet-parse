@@ -1,3 +1,61 @@
+/* --- Scorecards --- */
+
+#bolageriet-scorecards {
+  display: flex;
+  gap: 16px;
+  padding: 0 0 20px 0;
+  width: 100%;
+}
+
+.bolageriet-scorecard {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.04);
+  transition: box-shadow 0.15s ease;
+}
+
+.bolageriet-scorecard:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
+.bolageriet-scorecard-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #8a95a3;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.bolageriet-scorecard-numbers {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bolageriet-scorecard-sum {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2c3e50;
+  line-height: 1.1;
+}
+
+.bolageriet-scorecard-count {
+  font-size: 13px;
+  font-weight: 500;
+  color: #8a95a3;
+}
+
+.bolageriet-scorecard-count small {
+  font-size: 13px;
+  font-weight: 500;
+  color: #8a95a3;
+}
+
+/* --- Export button --- */
+
 #bolageriet-export-btn {
   position: fixed;
   bottom: 24px;
